@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文字云分析</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="info">
+            <h1>文字云分析</h1>
+            <div id="controls">
+                <input type="text" id="searchInput" placeholder="搜索关键词..." />
+                <button id="searchBtn">搜索</button>
+                <button id="animateBtn">动画</button>
+                <button id="exportBtn">导出</button>
+                <select id="layoutSelect">
+                    <option value="sphere">球形</option>
+                    <option value="helix">螺旋</option>
+                    <option value="grid">网格</option>
+                </select>
+            </div>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div id="tooltip"></div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
